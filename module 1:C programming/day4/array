@@ -1,0 +1,86 @@
+/******************************************************************************
+
+                            Online C Compiler.
+                Code, Compile, Run and Debug C program online.
+Write your code in this editor and press "Run" button to compile and execute it.
+
+*******************************************************************************/
+
+#include <stdio.h>
+
+ /*int main()
+{
+   int v[]={10,11,12,13,14,15};
+    for(int i=0;i<6;i++){
+    
+    printf("%d\n",v[i]);
+    }*/
+    
+    /*int v[5];
+    v[0]=2;
+    v[1]=4;
+    v[3]=6;
+    for(int i=0;i<6;i++){
+    
+    printf("v[%d]=%d\n",i,v[i]);
+    }*/
+    
+   /* int v[5];
+    printf("enter a numbers");
+     for(int i=0;i<6;i++){
+    
+    scanf("%d",&v[i]);
+    }
+    
+    printf("the array elements are:");
+     for(int i=0;i<6;i++){
+    
+    printf("v[%d]=%d\n",i,v[i]);
+    }*/
+    
+    
+    
+      /*int v[5];
+      int sum=0;
+    printf("enter a numbers");
+     for(int i=0;i<5;i++){
+    
+    scanf("%d",&v[i]);
+    }
+    
+    printf("the array elements are:");
+     for(int i=0;i<5;i++){
+         sum+=v[i];
+    
+    //printf("v[%d]=%d\n",i,v[i]);
+    }
+    printf("sum of array elements:%d\n",sum);
+     printf("average of array elements:%d",sum/5);*/
+     
+     
+     //2d array
+    /* int arr[3][3]={{1,2,3},{2,4,5},{4,4,5}};
+for(int i=0;i<3;i++){ 
+    for(int j=0;j<3;j++){
+        printf("%d",arr[i][j]); 
+        
+    }
+    printf("\n");
+} 
+    
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    return 0;
+}*/
